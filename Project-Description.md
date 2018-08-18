@@ -27,17 +27,17 @@ location details:
 ### Strengths
 * Meets an identified need (Shirley had to do this, was a PITA, wants a better way to track postering campaigns) 
 * Potential promotional or cross-promotion tool for digital printers?
-###Weaknesses
+### Weaknesses
 * Do we know that people will use it?
 * Is there another app out there doing the same job?
 * No identified revenue stream - need to figure out to support app development
-##Opportunities
+## Opportunities
 * Better drive information campaigns. Ease work required to do a poster campaign. Get better sense of results. 
 * Give low-budget print campaigns the same trackable tools that social media currently has.
 * Aggregate data of where orgs are postering around city - already seen as potentially effective locations. Ability to socially share that information. 
 * Small businesses, nonprofits, local governments, community organizations without large advertising budgets. 
 * Value-add to print campaigns
-##Threats
+## Threats
 * Will it make enough money to cover costs?
 * Need sufficient adoption to scale
 
