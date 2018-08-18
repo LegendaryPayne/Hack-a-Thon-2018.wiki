@@ -17,11 +17,11 @@ location details:
 * Details regarding maintenance (how long is the poster likely to be left up, do posterers need to take it down, applicable laws, bylaws and ordinance)
 * Routing details
 * Most effective map and estimated time to post your posters (needs to gathered and aggregated)
-** Individual campaign details:
-** Anticipated effectiveness period (is it for a one time event or a series of events)
-** Applicable QR codes, promo codes or promotional coupons
-** Date posted, 
-** Campaign length
+* Individual campaign details:
+   * Anticipated effectiveness period (is it for a one time event or a series of events)
+   * Applicable QR codes, promo codes or promotional coupons
+   * Date posted, 
+   * Campaign length
 
 ## SWOT
 ### Strengths
